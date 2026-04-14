@@ -1,0 +1,68 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-buildid.txt
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Secrets
+.env
+.env.*
+*.keystore
+credentials.json
+
+# Session logs (gitignore but keep structure)
+production/session-logs/
+
+# ET Server Build Output
+Server/Bin/
+Server/Logs/
+
+# YooAsset Build Output
+Unity/Assets/StreamingAssets/yoo/
+
+# Luban Generated Output (keep templates, ignore generated)
+**/Gen_*
+
+# HybridCLR
+Unity/HybridCLRData/
